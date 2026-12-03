@@ -129,3 +129,19 @@ Open the following URL in your browser:
 ```text
 http://localhost/inventory-management-system/
 ```
+### 8. Run the Application
+
+1. Start Apache and MySQL from XAMPP Control Panel.
+2. Open your browser.
+3. Navigate to:
+
+   http://localhost/inventory-management-system/
+
+4. The application will redirect to the Login Page.
+5. Log in using an existing Admin or Staff account.
+
+## Screenshots
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
