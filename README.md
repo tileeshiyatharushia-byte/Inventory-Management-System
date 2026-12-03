@@ -143,5 +143,16 @@ http://localhost/inventory-management-system/
 ## Screenshots
 
 ### Admin Dashboard
-
 ![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Products Management
+![Products Management](screenshots/products.png)
+
+### Inventory Management
+![Inventory Management](screenshots/inventory.png)
+
+### Orders Management
+![Orders Management](screenshots/orders.png)
+
+### Sales Reports
+![Sales Reports](screenshots/sales-reports.png)
