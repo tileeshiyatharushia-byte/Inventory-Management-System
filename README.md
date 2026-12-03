@@ -122,23 +122,13 @@ The `mail.php` file is excluded from Git using `.gitignore` to protect email cre
 Never upload actual Gmail credentials or App Passwords to GitHub.
 
 
-### 8. Run the Application
+## Running the Application
 
-Open the following URL in your browser:
+This project is currently configured for local development using XAMPP.
 
-```text
-http://localhost/inventory-management-system/
-```
-### 8. Run the Application
+A live online demo is not available yet. The application can be run locally by following the Installation & Setup instructions above.
 
-1. Start Apache and MySQL from XAMPP Control Panel.
-2. Open your browser.
-3. Navigate to:
-
-   http://localhost/inventory-management-system/
-
-4. The application will redirect to the Login Page.
-5. Log in using an existing Admin or Staff account.
+Online hosting and a live demo link will be added in the future.
 
 ## Screenshots
 
